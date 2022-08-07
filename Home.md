@@ -4,7 +4,7 @@
 
 ## MENU
 
-* <a href = "http://www.globo.com.br">teste 1</a>
+* <a href = "https://github.com/adrianoneres2/BancoDeDados/wiki/pagina-2">teste 1</a>
   * TESTE 1.1
 * TESTE 2
 * TESTE 3
