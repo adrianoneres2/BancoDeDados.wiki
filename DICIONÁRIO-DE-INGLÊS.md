@@ -5,6 +5,9 @@
 <tr><td>wasted</td><td>desperdiçada</td>
 <tr><td>Reclaim</td><td>Recuperar</td>
 <tr><td>thresholds</td><td>Limites</td>
+<tr><td>planning</td><td>planejamento</td>
+<tr><td>(growth</td><td>crescimento</td>
+
 
 </tr>
 </table>
