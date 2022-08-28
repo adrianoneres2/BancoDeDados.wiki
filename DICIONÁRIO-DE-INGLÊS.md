@@ -20,6 +20,7 @@
 <tr><td>chaining</td><td>Encadeamento</td>
 <tr><td>entire</td><td>Inteiro</td>
 <tr><td>decreases</td><td>Diminui</td>
+<tr><td>retrieve</td><td>Recuperar</td>
 
 
 
