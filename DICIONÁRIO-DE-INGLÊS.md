@@ -25,6 +25,9 @@
 <tr><td>amount</td><td>quantia</td>
 <tr><td>Tracked</td><td>Monitorados</td>
 <tr><td>leaves</td><td>folhas</td>
+<tr><td>Better</td><td>Melhor</td>
+<tr><td>behavior</td><td>comportamento</td>
+
 
 
 
