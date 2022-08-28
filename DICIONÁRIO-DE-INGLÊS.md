@@ -27,6 +27,7 @@
 <tr><td>leaves</td><td>folhas</td>
 <tr><td>Better</td><td>Melhor</td>
 <tr><td>behavior</td><td>comportamento</td>
+<tr><td>become</td><td>vir a ser</td>
 
 
 
