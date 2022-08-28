@@ -30,6 +30,8 @@
 <tr><td>become</td><td>vir a ser</td>
 <tr><td>may</td><td>Pode</td>
 <tr><td>improving</td><td>melhorando</td>
+<tr><td>hundreds</td><td>centenas</td>
+<tr><td>thousands</td><td>milhares</td>
 
 
 
