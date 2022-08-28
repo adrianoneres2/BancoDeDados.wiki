@@ -13,6 +13,8 @@
 <tr><td>trend</td><td>Tendência</td>
 <tr><td>tell</td><td>Dizer</td>
 <tr><td>whether</td><td>se</td>
+<tr><td>means</td><td>Significa</td>
+
 
 </tr>
 </table>
