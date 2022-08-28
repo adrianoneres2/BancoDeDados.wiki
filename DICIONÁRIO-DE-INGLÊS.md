@@ -28,6 +28,7 @@
 <tr><td>Better</td><td>Melhor</td>
 <tr><td>behavior</td><td>comportamento</td>
 <tr><td>become</td><td>vir a ser</td>
+<tr><td>may</td><td>Pode</td>
 
 
 
