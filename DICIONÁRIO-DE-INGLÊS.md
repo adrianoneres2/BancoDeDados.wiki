@@ -4,7 +4,7 @@
   <td>TRADUÇÃO</td>
 </tr>
 <tr>
-  <td>adafdf</td>
-  <td>adafdf</td>
+  <td>Proactively</td>
+  <td>Proativamente</td>
 </tr>
 </table>
