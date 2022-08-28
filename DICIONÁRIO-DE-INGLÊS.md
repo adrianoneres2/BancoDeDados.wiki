@@ -3,6 +3,7 @@
 <tr><td>Proactively</td><td>Proativamente</td>
 <tr><td>deferred</td><td>Adiada</td>
 <tr><td>wasted</td><td>desperdiçada</td>
+<tr><td>Reclaim</td><td>Recuperar</td>
 
 </tr>
 </table>
