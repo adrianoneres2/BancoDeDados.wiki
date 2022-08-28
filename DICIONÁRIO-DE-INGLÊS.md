@@ -29,6 +29,7 @@
 <tr><td>behavior</td><td>comportamento</td>
 <tr><td>become</td><td>vir a ser</td>
 <tr><td>may</td><td>Pode</td>
+<tr><td>improving</td><td>melhorando</td>
 
 
 
