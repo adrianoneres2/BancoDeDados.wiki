@@ -17,6 +17,9 @@
 <tr><td>reached</td><td>Alcançado</td>
 <tr><td>dashed</td><td>tracejadas</td>
 <tr><td>unavoidable</td><td>invitável</td>
+<tr><td>chaining</td><td>Encadeamento</td>
+<tr><td>entire</td><td>Inteiro</td>
+
 
 
 </tr>
