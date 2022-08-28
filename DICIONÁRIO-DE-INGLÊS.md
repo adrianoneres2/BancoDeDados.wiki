@@ -1,1 +1,10 @@
-PALAVRA | TRADUÇÃO
+<table>
+<tr>
+  <td>PALAVRA</td>
+  <td>TRADUÇÃO</td>
+</tr>
+<tr>
+  <td>adafdf</td>
+  <td>adafdf</td>
+</tr>
+</table>
