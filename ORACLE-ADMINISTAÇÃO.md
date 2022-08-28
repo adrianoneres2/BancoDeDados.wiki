@@ -1,8 +1,2 @@
 ## Gerenciamento de espaço
-* <a href = "https://github.com/adrianoneres2/BancoDeDados/wiki/pagina-2">teste 1</a>
-  * TESTE 1.1
-  * TESTE 1.2
-* TESTE 2
-* TESTE 3
-* TESTE 4
-* TESTE 6
+## Gerenciamento de espaço 2 
