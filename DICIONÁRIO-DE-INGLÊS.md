@@ -11,6 +11,8 @@
 <tr><td>improved</td><td>melhorou</td>
 <tr><td>override</td><td>sobrepor</td>
 <tr><td>trend</td><td>Tendência</td>
+<tr><td>tell</td><td>Dizer</td>
+<tr><td>whether</td><td>se</td>
 
 </tr>
 </table>
