@@ -10,6 +10,7 @@
 <tr><td>rather</td><td>em vez de</td>
 <tr><td>improved</td><td>melhorou</td>
 <tr><td>override</td><td>sobrepor</td>
+<tr><td>trend</td><td>Tendência</td>
 
 </tr>
 </table>
