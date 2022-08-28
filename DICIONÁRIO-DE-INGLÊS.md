@@ -33,6 +33,7 @@
 <tr><td>hundreds</td><td>centenas</td>
 <tr><td>thousands</td><td>milhares</td>
 <tr><td>upon</td><td>sobre</td>
+<tr><td>enough</td><td>o suficiente</td>
 
 
 </tr>
