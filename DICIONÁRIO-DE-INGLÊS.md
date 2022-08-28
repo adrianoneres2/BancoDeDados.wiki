@@ -19,6 +19,7 @@
 <tr><td>unavoidable</td><td>invitável</td>
 <tr><td>chaining</td><td>Encadeamento</td>
 <tr><td>entire</td><td>Inteiro</td>
+<tr><td>decreases</td><td>Diminui</td>
 
 
 
