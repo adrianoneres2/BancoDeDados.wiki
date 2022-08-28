@@ -16,6 +16,7 @@
 <tr><td>means</td><td>Significa</td>
 <tr><td>reached</td><td>Alcançado</td>
 <tr><td>dashed</td><td>tracejadas</td>
+<tr><td>unavoidable</td><td>invitável</td>
 
 
 </tr>
