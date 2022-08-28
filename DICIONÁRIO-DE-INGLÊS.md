@@ -7,6 +7,7 @@
 <tr><td>thresholds</td><td>Limites</td>
 <tr><td>planning</td><td>planejamento</td>
 <tr><td>growth</td><td>crescimento</td>
+<tr><td>rather</td><td>em vez de</td>
 
 
 </tr>
