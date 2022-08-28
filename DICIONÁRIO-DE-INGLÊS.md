@@ -14,6 +14,7 @@
 <tr><td>tell</td><td>Dizer</td>
 <tr><td>whether</td><td>se</td>
 <tr><td>means</td><td>Significa</td>
+<tr><td>reached</td><td>Alcançado</td>
 
 
 </tr>
