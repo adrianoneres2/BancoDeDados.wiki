@@ -22,6 +22,7 @@
 <tr><td>decreases</td><td>Diminui</td>
 <tr><td>retrieve</td><td>Recuperar</td>
 <tr><td>attempts</td><td>tentativas</td>
+<tr><td>amount</td><td>quantia</td>
 
 
 
